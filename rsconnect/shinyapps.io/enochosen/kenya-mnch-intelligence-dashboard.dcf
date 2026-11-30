@@ -1,0 +1,11 @@
+name: kenya-mnch-intelligence-dashboard
+title: Kenya MNCH Intelligence Dashboard
+username: enochosen
+account: enochosen
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18550470
+appGuid:
+bundleId: 12885795
+url: https://enochosen.shinyapps.io/kenya-mnch-intelligence-dashboard/
+version: 1

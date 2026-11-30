@@ -1,0 +1,35 @@
+variable,description,data_type
+record_id,Unique synthetic admission identifier,Character
+admission_date,"Admission date, 2021-2025",Date
+discharge_date,Synthetic discharge date,Date
+facility_name,Illustrative facility label; not evidence of participation,Categorical
+county,County associated with illustrative facility,Categorical
+subcounty,Synthetic subcounty grouping,Categorical
+residence_type,"Rural, peri-urban or urban",Categorical
+distance_to_facility_km,Illustrative distance in kilometres,Numeric
+admission_source,Route of admission,Categorical
+referred_in,Referred from another facility,Categorical
+child_sex,Child sex,Categorical
+age_days,Age at admission in days,Integer
+age_months,Age at admission in months,Numeric
+age_group,"Neonate, infant, young child or child aged 24-59 months",Categorical
+maternal_age_years,Synthetic maternal age,Integer
+maternal_education,Maternal education category,Categorical
+maternal_parity,Synthetic number of previous births,Integer
+maternal_anc_visits,Synthetic antenatal care visits,Integer
+maternal_hiv_status,Maternal HIV status or not recorded,Categorical
+place_of_birth,Synthetic place of birth,Categorical
+mode_of_delivery,Synthetic delivery mode,Categorical
+gestational_age_weeks,Gestational age at birth; some missing,Numeric
+preterm_birth,Gestational age below 37 weeks,Categorical
+birth_weight_kg,Birth weight in kg; some missing,Numeric
+low_birth_weight,Birth weight below 2.5 kg,Categorical
+apgar_score_5min,Five-minute Apgar score; some missing,Numeric
+vaccination_status,Illustrative vaccination status category,Categorical
+primary_diagnosis,Main admission diagnosis group,Categorical
+severity_at_admission,Illustrative clinical severity,Categorical
+oxygen_therapy,Whether oxygen was given,Categorical
+icu_admission,Whether ICU admission occurred,Categorical
+dehydration,Whether dehydration was recorded,Categorical
+length_of_stay_days,Length of stay in days,Integer
+discharge_outcome,"Discharged alive, died or referred out",Categorical
